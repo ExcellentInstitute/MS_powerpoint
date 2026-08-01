@@ -337,5 +337,35 @@ const pptBookData = [
                 imgSrc: "images/ppt-41-guides.jpg"
             }
         ]
+    },
+    {
+        id: "chapter16",
+        title: "Chapter 16: DCA Exclusive (Advanced Presentations)",
+        topics: [
+            {
+                heading: "Mastering Slides & Transitions",
+                text: "For DCA professional presentations, use clean layouts and smooth transitions like 'Morph' or 'Fade'. Avoid flashy animations that distract the audience. Keep your slides simple with clear bullet points instead of long paragraphs.",
+                shortcut: "Alt + K (Opens the Transitions tab instantly)",
+                imgSrc: "images/ppt-42-slides-transitions.jpg"
+            },
+            {
+                heading: "Page Setup & Printing",
+                text: "Before printing, check your Page Setup. Go to Design > Slide Size to ensure it fits the projector screen (16:9 or 4:3). When printing for the audience, always print 'Handouts' (3 to 6 slides per page) to save paper and ink.",
+                shortcut: "Ctrl + P (Opens Print Preview to set Handouts)",
+                imgSrc: "images/ppt-43-page-setup.jpg"
+            },
+            {
+                heading: "Save as PDF & Shortcuts",
+                text: "Always save your final presentation as a PDF (File > Export) if you want to email it without the fonts or layout breaking on another computer. DCA Pro Shortcuts: F5 (Start Slideshow), Shift+F5 (Start from current slide), and Ctrl+M (New Slide).",
+                shortcut: "F12 (Opens Save As dialog quickly)",
+                imgSrc: "images/ppt-44-pdf-shortcuts.jpg"
+            },
+            {
+                heading: "DCA Practice Assignments",
+                text: "Your practical tasks: 1. Create a 5-slide presentation on 'Computer Generations' using the Morph transition. 2. Set up the print settings for a 3-slide handout with notes. 3. Export your completed presentation as a secure PDF file.",
+                shortcut: "Save all assignments in your personal DCA folder!",
+                imgSrc: "images/ppt-45-assignments.jpg"
+            }
+        ]
     }
 ];

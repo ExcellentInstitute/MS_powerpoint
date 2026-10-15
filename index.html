@@ -2,13 +2,22 @@
 <html lang="en">
 <head>
     <script>
+        // Detect if running inside Excellent Institute Mobile App
+        function isMobileApp() {
+            return !!(window.isExcellentMobileApp || window.location.hash.includes('admin') || window.location.search.includes('target=') || window.location.search.includes('chapter='));
+        }
+        if (isMobileApp()) {
+            localStorage.setItem('excellent_auth', 'true');
+        }
+
         // Check if the user has already verified their device
         if (localStorage.getItem('excellent_auth') !== 'true') {
             
             // Wait for the page to load, then hide everything and show the lock
             document.addEventListener("DOMContentLoaded", function() {
+                if (isMobileApp()) return;
                 // Hide the actual website content
-                document.body.style.visibility = "hidden"; 
+                document.body.style.visibility = "hidden";
                 document.body.style.overflow = "hidden";
                 
                 // Create the dark lock screen overlay
@@ -335,7 +344,16 @@
         let isAdvancedUnlocked = false; // For PGDCA
         let isDcaUnlocked = false;      // For DCA
 
+        // Universal Data Hook for Flutter Offline PDF Builder
+        function getCourseData() {
+            return typeof pptBookData !== 'undefined' ? pptBookData : null;
+        }
+
         function initApp() {
+            if (isMobileApp()) {
+                isAdvancedUnlocked = true;
+                isDcaUnlocked = true;
+            }
             if (typeof pptBookData === 'undefined') {
                 contentDisplay.innerHTML = `<h2 style="color:red; text-align:center; padding:50px;">Awaiting Data File...</h2>`;
                 return;
